@@ -11,8 +11,8 @@ import {
 } from 'react-native';
 import { useRouter } from 'expo-router';
 import { Input, InputField, Button, ButtonText } from '@gluestack-ui/themed';
-import { useAuthStore } from '../store/authStore';
-import { authAPI, employeeAPI } from '../services/api';
+import { useAuthStore } from '@/store/authStore';
+import { authAPI, employeeAPI } from '@/services/api';
 
 export default function LoginScreen() {
   const [email, setEmail] = useState('');

@@ -11,8 +11,8 @@ import {
 } from 'react-native';
 import { useRouter } from 'expo-router';
 import { Input, InputField, Button, ButtonText, Select, SelectTrigger, SelectInput, SelectPortal, SelectBackdrop, SelectContent, SelectItem } from '@gluestack-ui/themed';
-import { authAPI } from '../services/api';
-import { useAuthStore } from '../store/authStore';
+import { authAPI } from '@/services/api';
+import { useAuthStore } from '@/store/authStore';
 
 export default function RegisterScreen() {
   const [fullName, setFullName] = useState('');

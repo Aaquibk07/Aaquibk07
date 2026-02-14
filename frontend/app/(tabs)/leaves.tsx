@@ -12,8 +12,8 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { Input, InputField, Button, ButtonText, Textarea, TextareaInput } from '@gluestack-ui/themed';
-import { useAuthStore } from '../store/authStore';
-import { leaveAPI } from '../services/api';
+import { useAuthStore } from '@/store/authStore';
+import { leaveAPI } from '@/services/api';
 import { format, addDays } from 'date-fns';
 
 export default function LeavesScreen() {
