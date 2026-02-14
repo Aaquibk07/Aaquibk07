@@ -1,7 +1,5 @@
 import { useEffect } from 'react';
 import { Stack, useRouter, useSegments } from 'expo-router';
-import { GluestackUIProvider } from '@gluestack-ui/themed';
-import { config } from '../gluestack.config';
 import { useAuthStore } from '@/store/authStore';
 
 export default function RootLayout() {
@@ -26,11 +24,9 @@ export default function RootLayout() {
   }, [isAuthenticated, isLoading, segments]);
 
   return (
-    <GluestackUIProvider config={config}>
-      <Stack screenOptions={{ headerShown: false }}>
-        <Stack.Screen name="(auth)" options={{ headerShown: false }} />
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-      </Stack>
-    </GluestackUIProvider>
+    <Stack screenOptions={{ headerShown: false }}>
+      <Stack.Screen name="(auth)" options={{ headerShown: false }} />
+      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+    </Stack>
   );
 }
