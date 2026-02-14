@@ -11,8 +11,8 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import * as Location from 'expo-location';
-import { useAuthStore } from '../../store/authStore';
-import { attendanceAPI } from '../../services/api';
+import { useAuthStore } from '../store/authStore';
+import { attendanceAPI } from '../services/api';
 import { format } from 'date-fns';
 
 export default function AttendanceScreen() {

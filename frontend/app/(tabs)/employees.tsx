@@ -9,8 +9,8 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import { useAuthStore } from '../../store/authStore';
-import { employeeAPI } from '../../services/api';
+import { useAuthStore } from '../store/authStore';
+import { employeeAPI } from '../services/api';
 import { FlashList } from '@shopify/flash-list';
 
 export default function EmployeesScreen() {
