@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Stack, useRouter, useSegments } from 'expo-router';
 import { GluestackUIProvider } from '@gluestack-ui/themed';
-import { config } from '@gluestack-ui/themed/config';
+import { config } from '../gluestack.config';
 import { useAuthStore } from '@/store/authStore';
 
 export default function RootLayout() {
